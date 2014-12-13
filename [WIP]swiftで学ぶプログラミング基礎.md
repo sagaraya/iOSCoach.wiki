@@ -99,6 +99,12 @@ http://ja.wikipedia.org/wiki/Swift_(%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9
 iPhoneアプリ開発においては、いろんなクラスがあらかじめ用意されているので、少しプログラムを書くだけで、それなりに複雑なことができる。
 
 
+## Model, View, Controller
+クラスがいっぱいあると結局整理できなくなって、よくわからなくなるので、Model, View, Controllerにわけて考える
+
+あとで書く
+
+
 ## swiftやiPhoneアプリ開発特有のちょっとわかりづらいところ
 ### nil
 
