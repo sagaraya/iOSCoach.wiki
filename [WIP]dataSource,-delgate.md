@@ -1,0 +1,9 @@
+## dataSoucr
+複数のデータを扱うクラスには、dataSourceという仕組みがある。
+
+- UIPageViewControllerは複数のページを扱う
+- UITableViewControllerやUICollectionViewControllerは複数のセルを扱う
+
+複数のデータの振る舞いを管理するのがdataSourceです。
+
+もっとくわしく、dataSourceのメソッドだしつつ書く
