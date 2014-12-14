@@ -52,6 +52,7 @@ var year:Int = 2014
 - 文字列
 - 配列
 - 辞書
+- その他任意のクラス（クラスは下で説明しています）
 
 http://ja.wikipedia.org/wiki/Swift_(%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9E)#.E5.9F.BA.E6.9C.AC.E3.83.87.E3.83.BC.E3.82.BF.E5.9E.8B にあるコードをplaygroundで実行してみよう。
 
