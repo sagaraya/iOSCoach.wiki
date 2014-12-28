@@ -9,7 +9,8 @@
  - HealthKit：健康関連の情報にアクセスするための機能を提供
  - etc...
 - Apple以外が提供しているもの
- - あとでかく
+ - [AFNetworking/AFNetworking](https://github.com/AFNetworking/AFNetworking)
+ - [alexdrone/ios-fontawesome](https://github.com/alexdrone/ios-fontawesome)
  - etc... [多くの開発者が無償でライブラリを公開している](http://cocoapods.wantedly.com/)
 
 
