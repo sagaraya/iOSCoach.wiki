@@ -11,9 +11,8 @@
  - HealthKit：健康関連の情報にアクセスするための機能を提供
  - etc...
 - Apple以外が提供しているもの
- - [AFNetworking/AFNetworking](https://github.com/AFNetworking/AFNetworking)
- - [alexdrone/ios-fontawesome](https://github.com/alexdrone/ios-fontawesome)
- - etc... [多くの開発者が無償でライブラリを公開している](http://cocoapods.wantedly.com/)
+ - [Swift 時代の新定番！iOS アプリ開発で使えるオススメのオープンソースライブラリまとめ ｜ Developers.IO](http://dev.classmethod.jp/smartphone/iphone/swift-oss/)
+ - etc... 他にもたくさんある。[COCOAPODS SEARCH](http://cocoapods.wantedly.com/)
 
 
 ## ライブラリ管理
