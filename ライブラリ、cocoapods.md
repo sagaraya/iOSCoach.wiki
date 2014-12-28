@@ -20,6 +20,9 @@
 - [生産性ガチアゲなオープンソースiOSライブラリ（終）：iOSライブラリ管理の神ツール「CocoaPods」のインストールと使い方 (1/2) - ＠IT](http://www.atmarkit.co.jp/ait/articles/1403/08/news008.html)
 - [Objective-C - CocoaPodsでPodの利用＆作成のメモ - Qiita](http://qiita.com/makoto_kw/items/edf758a67bd4c2ba5b7a)
 
+**```pod install```したら、それ以降は```.xcodeproj```のファイルではなく、```.xcworkspace```のファイルを使うこと。**
+cocoapodsでインストールしたライブラリは別プロジェクト扱いになるため、複数のプロジェクトを１つで開けるワークスペースを利用する。
+
 ただし、cocoapodsはobjective-cで書かれたライブラリを管理するためのものなので、[swiftのプロジェクトから使う場合は、Bridging-Header.h をおいてimportする。](http://qiita.com/skatata/items/1facd024d239b9545031)
 
 あとで書く：swfitで書かれたライブラリを管理するほうほう
