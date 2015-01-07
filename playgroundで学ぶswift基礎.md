@@ -2,7 +2,7 @@ https://github.com/sagaraya/iOSCoach/wiki/%5BWIP%5Dswiftで学ぶプログラミ
 
 playgroundに以下のコードをコピペしてください。
 上から読んでいってください。
-途中に課題があるので、実際にプログラミングしてみてください。hjj
+途中に課題があるので、実際にプログラミングしてみてください。
 
 ```swift
 // # コメント
