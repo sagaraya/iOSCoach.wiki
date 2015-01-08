@@ -271,3 +271,8 @@ view.addSubview(label)
 2. red view追加の処理を関数化して、関数を呼び出すだけで、赤いViewを複数表示してください。
 */
 ```
+
+
+## 参考
+- [Swift日本語チュートリアル ~ 前編（Apple公式ドキュメントSwift Tour±α） - こんにゃくマガジン](http://xavier.hateblo.jp/entry/2014/06/12/223346)
+- [超初心者向けSwift解説、勉強会レポート【スライド付】 | 株式会社LIG](http://liginc.co.jp/web/programming/129504)
