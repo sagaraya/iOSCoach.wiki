@@ -226,6 +226,7 @@ Personクラスを継承して、新しくクラスをつくってください�
 
 
 // # プログラムによるViewの作成
+// 目標：既存クラスの使い方を理解する
 import UIKit
 
 var view:UIView = UIView()
@@ -236,11 +237,11 @@ view.backgroundColor = bgcolor
 view.frame = frame
 
 //red view
-var whiteViewFrame: CGRect = CGRectMake(33, 30 , 60, 60)
-var whiteView: UIView = UIView(frame: whiteViewFrame)
-var whiteColor: UIColor = UIColor.redColor()
-whiteView.backgroundColor = whiteColor
-view.addSubview(whiteView)
+var redViewFrame: CGRect = CGRectMake(33, 30 , 60, 60)
+var redView: UIView = UIView(frame: redViewFrame)
+var redColor: UIColor = UIColor.redColor()
+redView.backgroundColor = redColor
+view.addSubview(redView)
 
 //blue view
 var blueViewFrame: CGRect = CGRectMake(120, 30 , 60, 60)
@@ -249,18 +250,11 @@ var blueColor: UIColor = UIColor.blueColor()
 blueView.backgroundColor = blueColor
 view.addSubview(blueView)
 
-//yellow view
-var yellowViewFrame: CGRect = CGRectMake(210, 30 , 100, 60)
-var yellowView: UIView = UIView(frame: yellowViewFrame)
-var yellowColor: UIColor = UIColor.yellowColor()
-yellowView.backgroundColor = yellowColor
-view.addSubview(yellowView)
-
 //label
 var label:UILabel = UILabel()
 label.text = "hello world"
 label.font = UIFont.systemFontOfSize(21)
-label.textColor = whiteColor
+label.textColor = UIColor.whiteColor()
 label.sizeToFit()
 view.addSubview(label)
 
@@ -268,10 +262,61 @@ view.addSubview(label)
 /*
 ## 課題
 1. 各viewのx,y座標や幅、高さを変えて、結果を確認してみてください。
-2. red view追加の処理を関数化して、関数を呼び出すだけで、赤いViewを複数表示してください。
+2. redViewの下に黄色のViewを追加してください。
+3. red view追加の処理を関数化して、関数を呼び出すだけで、赤いViewを複数表示してください。
 */
-```
 
+
+//--------------------------------------
+
+// # 既存クラスを継承して、オリジナルのクラスをつくる
+
+/*
+## 課題
+アプリのアイコンとその下にあるラベルをイメージした、AppIconViewクラスを作成してください。
+- UIViewクラスを継承してください。
+- イニシャライザ
+ - アイコンの色とラベルに表示する文字列を引数として受け取って、プロパティに代入する
+- プロパティ
+ - let viewFrame：view全体のframe (0, 0, 80, 100)とする
+ - let iconFrame：iconのframe (10, 10, 60, 60)とする
+ - let labelFrame：labelのframe (10, 75, 60, 20)とする
+ - var iconColor：アイコンの色
+ - var labelText：ラベルに表示する文字列
+- メソッド
+ - createView：アプリアイコンをイメージしたViewを生成する。返り値はなし。
+ - createIconView：iconViewを生成して、返す
+ - createLabel：labelを生成して、返す
+
+クラスを作成したら、次のようにviewを生成してください。
+var appIconView:AppIconView = AppIconView()
+appIconView.createView(color: UIColor.purpleColor(), labelText: "purple")
+
+完成図：http://i.gyazo.com/0a7c68859cb84cda7da7b7c1fec61011.png
+*/
+
+
+// ### ヒント
+// 角丸を実現するコード
+blueView.layer.cornerRadius = 10
+blueView.clipsToBounds = true
+
+// UIViewを継承する場合、イニシャライザは３つ必要
+/*
+    required init(coder aDecoder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+
+    override init(frame: CGRect) {
+        super.init(frame: viewFrame)
+    }
+
+    override init() {
+        super.init()
+    }
+*/
+
+```
 
 ## 参考
 - [Swift日本語チュートリアル ~ 前編（Apple公式ドキュメントSwift Tour±α） - こんにゃくマガジン](http://xavier.hateblo.jp/entry/2014/06/12/223346)
