@@ -276,7 +276,6 @@ view.addSubview(label)
 アプリのアイコンとその下にあるラベルをイメージした、AppIconViewクラスを作成してください。
 - UIViewクラスを継承してください。
 - イニシャライザ
- - アイコンの色とラベルに表示する文字列を引数として受け取って、プロパティに代入する
 - プロパティ
  - let viewFrame：view全体のframe (0, 0, 80, 100)とする
  - let iconFrame：iconのframe (10, 10, 60, 60)とする
