@@ -283,7 +283,7 @@ view.addSubview(label)
  - var iconColor：アイコンの色
  - var labelText：ラベルに表示する文字列
 - メソッド
- - createView：アプリアイコンをイメージしたViewを生成する。返り値はなし。
+ - createView：アプリアイコンをイメージしたViewを生成する。引数はアイコンの色とラベルの文字列。返り値はなし。
  - createIconView：iconViewを生成して、返す
  - createLabel：labelを生成して、返す
 
