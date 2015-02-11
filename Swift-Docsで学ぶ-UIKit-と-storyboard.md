@@ -23,7 +23,7 @@ https://sites.google.com/a/gclue.jp/swift-docs/
 
 ### ヒント
 - 新しくstoryboardをつくって、ドラッグ＆ドロップでUITableViewContollerを配置しよう
-- 新しくUITableViewControllerを継承したTableViewControllerというクラスをつくって、storyboard上のUITableViewContollerとひもづけよう
+- 新しくUITableViewControllerを継承したMyTableViewControllerというクラスをつくって、storyboard上のUITableViewContollerとひもづけよう
 
 ### 答え
 あとでかく
